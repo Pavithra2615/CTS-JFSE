@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap JavaScript Plugins</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+<div class="container mt-5">
+
+    <h2>Exercise 18.1 - Modal Popup</h2>
+
+    <button class="btn btn-primary"
+            data-bs-toggle="modal"
+            data-bs-target="#myModal">
+        Open Modal
+    </button>
+
+    <!-- Modal -->
+
+    <div class="modal fade" id="myModal">
+
+        <div class="modal-dialog">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title">
+                        Community Event
+                    </h5>
+
+                    <button class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+                    Welcome to the Community Event Portal!
+                </div>
+
+                <div class="modal-footer">
+
+                    <button class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Close
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <h2>Exercise 18.2 - Accordion</h2>
+
+    <div class="accordion" id="eventAccordion">
+
+        <div class="accordion-item">
+
+            <h2 class="accordion-header">
+
+                <button class="accordion-button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#event1">
+
+                    Event Details
+
+                </button>
+
+            </h2>
+
+            <div id="event1"
+                 class="accordion-collapse collapse show"
+                 data-bs-parent="#eventAccordion">
+
+                <div class="accordion-body">
+
+                    Music Festival on Saturday.
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="accordion-item">
+
+            <h2 class="accordion-header">
+
+                <button class="accordion-button collapsed"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#event2">
+
+                    Registration Info
+
+                </button>
+
+            </h2>
+
+            <div id="event2"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#eventAccordion">
+
+                <div class="accordion-body">
+
+                    Register online before the event.
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

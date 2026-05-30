@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Position Utilities</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+<div class="container mt-5">
+
+    <h2>Exercise 16.1 - Fixed Footer</h2>
+
+    <p>
+        Scroll the page and notice the footer stays fixed at the bottom.
+    </p>
+
+    <hr>
+
+    <h2>Exercise 16.2 - Badge Overlay</h2>
+
+    <div class="position-relative d-inline-block">
+
+        <img src="https://via.placeholder.com/300x200"
+             class="img-fluid"
+             alt="Event Image">
+
+        <span class="position-absolute top-0 start-100 translate-middle badge bg-danger">
+            New
+        </span>
+
+    </div>
+
+</div>
+
+<!-- Fixed Footer -->
+
+<footer class="position-fixed bottom-0 start-0 w-100 bg-dark text-white text-center p-3">
+
+    Community Portal Footer
+
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
